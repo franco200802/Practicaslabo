@@ -1,0 +1,19 @@
+recorrer un hash map 
+
+ejercicios del tipo de la prueba 
+
+como incluir el corrector
+
+2 interfaces y necesito implementar al experto las 2 interfaces 
+
+
+
+    @Override
+    public void PrepararLugarTrabajo() {
+        System.out.printf("Mi Stock a utilizar: ");
+        for (Map.Entry<Ingrediente, Integer> ingrediente : stockIngredientes.entrySet()){
+            if ()
+        }
+    }
+}
+
